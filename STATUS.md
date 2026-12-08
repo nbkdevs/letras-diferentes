@@ -13,3 +13,10 @@ State: PUBLISHED 8 Dec 2026 (PKT): GitHub and npm live. npm.io/Libraries.io pend
 
 Local checks: `npm test` (9 pass), `npm pack --dry-run` (7 files, 10 kB), tarball install + `npx letras-diferentes` OK, theme loads in Chrome 156.
 Rebuild theme: `python3 theme/make_theme.py` (zip in theme/dist, store images in store-graphics/). Listing: listings/CHROME_THEME.md.
+
+## Store/registry submissions (Dec 8, 2026)
+- RubyGems: https://rubygems.org/gems/espaco-invisivel (Live)
+- Packagist: https://packagist.org/packages/fontedeletra/nomes-personalizados (Live)
+- Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/addon/fontes-para-bio/ (Pending Review)
+- Edge Add-ons: store ID 0RDCK9GPR27J (Pending Review)
+- Chrome Web Store theme: https://chromewebstore.google.com/detail/haeihemkpabhadkelpcggfoaahanmkec (Pending Review)
