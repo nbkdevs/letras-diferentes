@@ -1,0 +1,119 @@
+{
+  "manifest_version": 3,
+  "name": "Tinta Aquarela",
+  "version": "1.0.0",
+  "description": "Indigo frame, warm paper toolbar and a teal, coral and gold watercolor ink bloom on every new tab.",
+  "homepage_url": "https://fontedeletra.com/letras-diferentes/",
+  "theme": {
+    "images": {
+      "theme_frame": "images/theme_frame.png",
+      "theme_toolbar": "images/theme_toolbar.png",
+      "theme_ntp_background": "images/theme_ntp_background.png",
+      "theme_tab_background": "images/theme_tab_background.png"
+    },
+    "colors": {
+      "frame": [
+        27,
+        46,
+        89
+      ],
+      "frame_inactive": [
+        58,
+        78,
+        118
+      ],
+      "toolbar": [
+        247,
+        241,
+        229
+      ],
+      "tab_text": [
+        27,
+        46,
+        89
+      ],
+      "tab_background_text": [
+        232,
+        238,
+        248
+      ],
+      "bookmark_text": [
+        27,
+        46,
+        89
+      ],
+      "ntp_background": [
+        244,
+        236,
+        220
+      ],
+      "ntp_text": [
+        27,
+        46,
+        89
+      ],
+      "ntp_link": [
+        24,
+        110,
+        130
+      ],
+      "ntp_header": [
+        27,
+        46,
+        89
+      ],
+      "ntp_section": [
+        247,
+        241,
+        229
+      ],
+      "button_background": [
+        24,
+        110,
+        130
+      ],
+      "toolbar_button_icon": [
+        27,
+        46,
+        89
+      ],
+      "omnibox_background": [
+        255,
+        252,
+        246
+      ],
+      "omnibox_text": [
+        27,
+        46,
+        89
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.6,
+        0.5,
+        0.3
+      ],
+      "frame": [
+        -1,
+        -1,
+        -1
+      ],
+      "frame_inactive": [
+        -1,
+        -1,
+        -1
+      ],
+      "background_tab": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat",
+      "ntp_logo_alternate": 1
+    }
+  }
+}

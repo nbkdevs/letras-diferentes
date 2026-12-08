@@ -1,0 +1,17 @@
+{
+  "name": "letras-diferentes",
+  "version": "1.0.0",
+  "description": "Letras diferentes para copiar e colar: converte texto em 20 estilos Unicode (cursiva, gótica, negrito, bolha, pequenas) mantendo acentos, e volta ao normal. Biblioteca + CLI, sem dependências.",
+  "keywords": ["letras diferentes", "letras bonitas", "fontes de letras", "unicode", "fancy text", "text generator", "cursiva", "gotica", "instagram", "cli", "portugues"],
+  "homepage": "https://fontedeletra.com/letras-diferentes/",
+  "bugs": { "url": "https://github.com/nbkdevs/letras-diferentes/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/nbkdevs/letras-diferentes.git" },
+  "license": "MIT",
+  "author": "Fonte de Letra <nbkdevs@gmail.com>",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "bin": { "letras-diferentes": "bin/letras-diferentes.js" },
+  "files": ["lib/", "bin/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
