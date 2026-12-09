@@ -26,3 +26,25 @@ Rebuild theme: `python3 theme/make_theme.py` (zip in theme/dist, store images in
 - Row 15 npm.io: Live (page loads and shows the package; its full report/README is not generated yet, and it shows version 0.0.0-stage). Site link = "homepage" -> /letras-diferentes/ (rel="noopener noreferrer", no nofollow = dofollow).
 - Row 10 Libraries.io: still Pending Review. The site returns 403 to automated checks (API needs a key), so it could not be verified.
 Client sheet totals: 12 Live, 2 Pending Review (Firefox, Libraries.io).
+
+## Auto-indexed pages added (9 Dec 2026, PKT)
+npm `letras-diferentes` and GitHub repo nbkdevs/letras-diferentes were picked up automatically by these sites. All are Live in the client sheet (rows 17-55 are the new auto-indexed rows).
+
+| Sheet row | Platform | Item URL | Site link -> /letras-diferentes/ | rel |
+|---|---|---|---|---|
+| 17 | jsDelivr (npm) | https://www.jsdelivr.com/package/npm/letras-diferentes | yes | nofollow |
+| 18 | jsDelivr (GitHub) | https://www.jsdelivr.com/package/gh/nbkdevs/letras-diferentes | yes | nofollow |
+| 22 | UNPKG | https://app.unpkg.com/letras-diferentes@1.0.0 | yes | none (dofollow) |
+| 23 | npmmirror | https://npmmirror.com/package/letras-diferentes | yes | none (dofollow) |
+| 24 | Yarn | https://yarnpkg.com/package?name=letras-diferentes | yes | none / noopener noreferrer (dofollow) |
+| 25 | Socket Dev (npm) | https://socket.dev/npm/package/letras-diferentes | yes | nofollow ugc |
+| 30 | deps.dev (npm) | https://deps.dev/npm/letras-diferentes | yes | nofollow |
+| 34 | Ecosyste.ms Packages (npm) | https://packages.ecosyste.ms/registries/npmjs.org/packages/letras-diferentes | yes | README anchors none (dofollow); Homepage field nofollow |
+| 42 | Snyk | https://security.snyk.io/package/npm/letras-diferentes | no | - |
+| 47 | Bundlephobia | https://bundlephobia.com/package/letras-diferentes | no | - |
+| 48 | npmgraph | https://npmgraph.js.org/?q=letras-diferentes | no | - |
+| 49 | Aikido Intel (npm) | https://intel.aikido.dev/packages/npm/letras-diferentes | no | - |
+| 53 | Ecosyste.ms Repos | https://repos.ecosyste.ms/hosts/GitHub/repositories/nbkdevs%2Fletras-diferentes | no | - |
+
+Checked, nothing for this page: Libraries.io (403, unverifiable), Skypack (404), Packagephobia (install error), npm trends (500), Openbase (connection closed), ecosyste crates 404.
+Client sheet totals: 53 platform rows = 51 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
