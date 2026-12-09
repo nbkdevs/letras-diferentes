@@ -28,7 +28,7 @@ Rebuild theme: `python3 theme/make_theme.py` (zip in theme/dist, store images in
 Client sheet totals: 12 Live, 2 Pending Review (Firefox, Libraries.io).
 
 ## Auto-indexed pages added (9 Dec 2026, PKT)
-npm `letras-diferentes` and GitHub repo nbkdevs/letras-diferentes were picked up automatically by these sites. All are Live in the client sheet (rows 17-55 are the new auto-indexed rows).
+npm `letras-diferentes` and GitHub repo nbkdevs/letras-diferentes were picked up automatically by these sites. All are Live in the client sheet (the 24 new auto-indexed rows are rows 17-40).
 
 | Sheet row | Platform | Item URL | Site link -> /letras-diferentes/ | rel |
 |---|---|---|---|---|
@@ -40,11 +40,7 @@ npm `letras-diferentes` and GitHub repo nbkdevs/letras-diferentes were picked up
 | 25 | Socket Dev (npm) | https://socket.dev/npm/package/letras-diferentes | yes | nofollow ugc |
 | 30 | deps.dev (npm) | https://deps.dev/npm/letras-diferentes | yes | nofollow |
 | 34 | Ecosyste.ms Packages (npm) | https://packages.ecosyste.ms/registries/npmjs.org/packages/letras-diferentes | yes | README anchors none (dofollow); Homepage field nofollow |
-| 42 | Snyk | https://security.snyk.io/package/npm/letras-diferentes | no | - |
-| 47 | Bundlephobia | https://bundlephobia.com/package/letras-diferentes | no | - |
-| 48 | npmgraph | https://npmgraph.js.org/?q=letras-diferentes | no | - |
-| 49 | Aikido Intel (npm) | https://intel.aikido.dev/packages/npm/letras-diferentes | no | - |
-| 53 | Ecosyste.ms Repos | https://repos.ecosyste.ms/hosts/GitHub/repositories/nbkdevs%2Fletras-diferentes | no | - |
 
 Checked, nothing for this page: Libraries.io (403, unverifiable), Skypack (404), Packagephobia (install error), npm trends (500), Openbase (connection closed), ecosyste crates 404.
-Client sheet totals: 53 platform rows = 51 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
+Removed (9 Dec 2026, PKT, approved by Nazzal): the auto-indexed rows that did not link to fontedeletra.com (piwheels, Snyk, pepy.tech, BestGems, Bundlephobia, npmgraph, Aikido Intel, Ecosyste.ms Repos) were deleted from the client sheet.
+Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 24 (rows 17-40).
