@@ -48,3 +48,9 @@ Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4
 ## Re-check (10 Dec 2026, 9:34 AM PKT)
 - Row 14 Libraries.io: still Pending Review. The page still returns 403 to automated checks, so it could not be verified.
 Client sheet totals: 39 platform rows = 37 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
+
+## Re-check (10 Dec 2026, 4:23 PM PKT)
+- Row 15 npm.io: BROKEN. https://npm.io/package/letras-diferentes now returns 404 "Package Not Found" (curl and headless Chrome), while npm.io/package/react loads and the npm registry still has letras-diferentes. Sheet left as Live pending Nazzal's decision.
+- Row 14 Libraries.io: still Pending Review. Still 403 to automated checks, so it could not be verified.
+- Other letras-diferentes rows checked (Chrome theme, npm, GitHub, jsDelivr npm + gh, UNPKG, npmmirror, Yarn, Socket npm, deps.dev npm, Ecosyste.ms npm): all load and still link to /letras-diferentes/.
+Client sheet totals: 39 platform rows = 37 marked Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Of the 37 Live, npm.io (row 15) is broken (404).
