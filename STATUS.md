@@ -7,7 +7,7 @@ State: PUBLISHED 8 Dec 2026 (PKT). Re-checked 9 Dec 2026: GitHub, npm, npm.io an
 |---|---|---|---|---|---|---|---|
 | 8 | NPM Packages | npm `letras-diferentes` (lib + CLI) | Nofollow | package.json `homepage` + README (2 links) | Letras Diferentes · Fontes de letras | https://www.npmjs.com/package/letras-diferentes | Live (1.0.0) |
 | (removed) | NPM io | same package (auto-indexed) | Dofollow | README rendered | Letras Diferentes | https://npm.io/package/letras-diferentes | Removed from sheet 10 Dec 2026 (404 as of Dec 10, approved by Nazzal) |
-| 10 | Libraries io | same package (auto-indexed) | Nofollow | homepage field | (bare URL) | https://libraries.io/npm/letras-diferentes | Pending Review (not indexed/verifiable yet) |
+| (removed) | Libraries io | same package (auto-indexed) | Nofollow | homepage field | (bare URL) | https://libraries.io/npm/letras-diferentes | Removed from sheet 11 Dec 2026 (Nazzal asked to remove the pending row) |
 | 13 | GitHub | repo nbkdevs/letras-diferentes | Nofollow | README (same file as npm) + repo homepage field | Letras Diferentes · Fontes de letras | https://github.com/nbkdevs/letras-diferentes | Live (tag v1.0.0) |
 | 2 | Chrome Webstore | theme "Tinta Aquarela" | Nofollow | manifest `homepage_url` + store homepage field | (bare URL) | https://chromewebstore.google.com/detail/haeihemkpabhadkelpcggfoaahanmkec | Live |
 
@@ -28,22 +28,22 @@ Rebuild theme: `python3 theme/make_theme.py` (zip in theme/dist, store images in
 Client sheet totals: 12 Live, 2 Pending Review (Firefox, Libraries.io).
 
 ## Auto-indexed pages added (9 Dec 2026, PKT)
-npm `letras-diferentes` and GitHub repo nbkdevs/letras-diferentes were picked up automatically by these sites. All are Live in the client sheet (the 25 auto-indexed rows are now rows 16-40 after npm.io was removed).
+npm `letras-diferentes` and GitHub repo nbkdevs/letras-diferentes were picked up automatically by these sites. All are Live in the client sheet (auto-indexed rows are now 15-39).
 
 | Sheet row | Platform | Item URL | Site link -> /letras-diferentes/ | rel |
 |---|---|---|---|---|
-| 16 | jsDelivr (npm) | https://www.jsdelivr.com/package/npm/letras-diferentes | yes | nofollow |
-| 17 | jsDelivr (GitHub) | https://www.jsdelivr.com/package/gh/nbkdevs/letras-diferentes | yes | nofollow |
-| 21 | UNPKG | https://app.unpkg.com/letras-diferentes@1.0.0 | yes | none (dofollow) |
-| 22 | npmmirror | https://npmmirror.com/package/letras-diferentes | yes | none (dofollow) |
-| 23 | Yarn | https://yarnpkg.com/package?name=letras-diferentes | yes | none / noopener noreferrer (dofollow) |
-| 24 | Socket Dev (npm) | https://socket.dev/npm/package/letras-diferentes | yes | nofollow ugc |
-| 29 | deps.dev (npm) | https://deps.dev/npm/letras-diferentes | yes | nofollow |
-| 33 | Ecosyste.ms Packages (npm) | https://packages.ecosyste.ms/registries/npmjs.org/packages/letras-diferentes | yes | README anchors none (dofollow); Homepage field nofollow |
+| 15 | jsDelivr (npm) | https://www.jsdelivr.com/package/npm/letras-diferentes | yes | nofollow |
+| 16 | jsDelivr (GitHub) | https://www.jsdelivr.com/package/gh/nbkdevs/letras-diferentes | yes | nofollow |
+| 20 | UNPKG | https://app.unpkg.com/letras-diferentes@1.0.0 | yes | none (dofollow) |
+| 21 | npmmirror | https://npmmirror.com/package/letras-diferentes | yes | none (dofollow) |
+| 22 | Yarn | https://yarnpkg.com/package?name=letras-diferentes | yes | none / noopener noreferrer (dofollow) |
+| 23 | Socket Dev (npm) | https://socket.dev/npm/package/letras-diferentes | yes | nofollow ugc |
+| 28 | deps.dev (npm) | https://deps.dev/npm/letras-diferentes | yes | nofollow |
+| 32 | Ecosyste.ms Packages (npm) | https://packages.ecosyste.ms/registries/npmjs.org/packages/letras-diferentes | yes | README anchors none (dofollow); Homepage field nofollow |
 
 Checked, nothing for this page: Libraries.io (403, unverifiable), Skypack (404), Packagephobia (install error), npm trends (500), Openbase (connection closed), ecosyste crates 404.
 Removed (9 Dec 2026, PKT, approved by Nazzal): the auto-indexed rows that did not link to fontedeletra.com (piwheels, Snyk, pepy.tech, BestGems, Bundlephobia, npmgraph, Aikido Intel, Ecosyste.ms Repos) were deleted from the client sheet.
-Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 25 (rows 16-40, including lib.rs).
+Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 25 (rows 15-39, including lib.rs).
 
 ## Re-check (10 Dec 2026, 9:34 AM PKT)
 - Row 14 Libraries.io: still Pending Review. The page still returns 403 to automated checks, so it could not be verified.
@@ -64,3 +64,42 @@ Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4
 - Row 8 npm: npmjs.com shows a bot check, but the npm registry confirms letras-diferentes is published.
 - npm.io (removed from the sheet on 10 Dec) still returns 404.
 Client sheet totals: 38 platform rows = 37 Live, 1 Pending Review (Libraries.io row 14).
+
+## Libraries.io row removed + link diversity audit (11 Dec 2026, 11:23 AM PKT)
+- Libraries.io (was row 14, Pending Review) deleted from the client sheet at Nazzal's request. Rows below moved up one: PyPI Stats is now row 14, auto-indexed rows are 15-39.
+- Client sheet now: 37 platform rows, all Live, 0 Pending Review.
+
+Audit of the live site links (target page and anchor), read from each live page (npm from the registry README, since npmjs.com shows a bot check). Pages: A /letras-diferentes/, B /espaco-invisivel/, C /fontes-de-letras/fontes-para-instagram/, D /letras-diferentes/nomes-personalizados/.
+
+| Row | Platform | Sheet link type | Page | Anchors on the live page (rel) |
+|---|---|---|---|---|
+| 2 | Chrome theme | Nofollow | A | "support site" (nofollow) |
+| 8 | npm | Nofollow | A | "Letras Diferentes", "Fontes de letras" (nofollow) |
+| 13 | GitHub (letras-diferentes) | Nofollow | A | bare URL repo homepage, "Letras Diferentes", "Fontes de letras" (nofollow) |
+| 15 | jsDelivr (npm) | Nofollow | A | Homepage icon (no text), "Letras Diferentes", "Fontes de letras" (nofollow) |
+| 16 | jsDelivr (GitHub) | Nofollow | A | "Letras Diferentes", "Fontes de letras" (nofollow) |
+| 20 | UNPKG | Dofollow | A | bare URL (dofollow) |
+| 21 | npmmirror | Dofollow | A | "Letras Diferentes", "Fontes de letras", bare URL (dofollow) |
+| 22 | Yarn | Dofollow | A | "Website" (dofollow), "Letras Diferentes", "Fontes de letras" (dofollow) |
+| 23 | Socket (npm) | Nofollow | A | "Letras Diferentes", "Fontes de letras" (nofollow) |
+| 28 | deps.dev (npm) | Nofollow | A | bare URL (nofollow) |
+| 32 | Ecosyste.ms (npm) | Dofollow | A | "Letras Diferentes", "Fontes de letras" (dofollow); "Homepage" (nofollow) |
+
+Distribution by page (rows): A 11, B 13, C 4, D 9 (37 rows). Dofollow rows: A 4, B 5, C 1, D 3.
+Site links by anchor type (69 links): exact main anchor 20 (5 dofollow / 15 nofollow); partial/variation 21 (6 df / 15 nf); brand 2 (1 df / 1 nf); bare URL 10 (3 df / 7 nf); generic label such as "Homepage" 16 (4 df / 12 nf). Plus 1 dofollow "privacy policy" link to /sobre-nos/politica-de-privacidade/ on Edge.
+Most repeated anchors: "Homepage" 10, "Letras Diferentes" 8, "Fontes de letras" 8, bare URL 8 (+1 repo homepage), "Espaco Invisivel" 7, "Nomes personalizados" 7, "Nome personalizado" 6, "Espaço Invisível" 4.
+
+Findings:
+1. Page mapping is correct: every row links to its own asset's page. No link goes to the fontedeletra.com homepage. Only exception: Edge's "privacy policy" link goes to /sobre-nos/politica-de-privacidade/.
+2. C (/fontes-de-letras/fontes-para-instagram/) has only 4 rows, and its only dofollow row (Edge, row 3) shows the publisher name "NBK Apps", not "Fontes para Instagram". "Fontes para Instagram" appears only once, on Docker Hub, which is now nofollow.
+3. 8 of the 13 dofollow rows carry no dofollow link with the main anchor: Edge (3, "NBK Apps"), crates.io (11, bare URL dofollow; the keyword anchors are nofollow), PyPI Stats (14, "Home page"), UNPKG (20, bare URL), Ecosyste.ms RubyGems (34, "Espaco Invisivel"), Safety DB (36, "Package homepage"), RubyDoc.info (37, "Espaco Invisivel"), Ruby Toolbox (38, "Homepage").
+4. Anchors repeat because the mirrors render the same README: "Letras Diferentes" + "Fontes de letras" on 8 rows, "Nomes personalizados" on 7, "Nome personalizado" on 6, "Espaco Invisivel" on 7. Client variations never used: "Letras bonitas", "Letras personalizadas", "Fontes Diferentes", "Letra diferente". The plan gave GitHub-A "Letras bonitas" + "Letras personalizadas", but it uses the npm README anchors.
+5. Packagist (row 6) does not show the README, so "Nome personalizado" is not on the page; only "Homepage" and the author "Fonte de Letra" link to D.
+6. Sheet Link Type differs from the live rel on crates.io (11: keyword anchors nofollow) and GitHub (13: repo homepage field is a bare URL). Left unchanged.
+
+Proposed fixes (need Nazzal's approval; none done):
+- GitHub nbkdevs/letras-diferentes README: change anchors to "Letras bonitas" and "Letras personalizadas" (nofollow, as planned). Affects only GitHub; npm keeps the published README.
+- Docker Hub overview: keep anchor "Fontes para Instagram" (fine as the only C keyword) or switch to bare URL; optional.
+- Edge: the publisher name "NBK Apps" is the account name and can't be changed per listing. Optionally set the privacy URL to the GitHub PRIVACY.md so the extra link doesn't go to /sobre-nos/.
+- Packagist: nothing to change without a new release; README not displayed.
+- Rows whose anchors are fixed labels (Homepage, Home page, Package homepage, Website, bare URL) can't be changed.
