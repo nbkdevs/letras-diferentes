@@ -57,3 +57,10 @@ Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4
 
 ## Change (10 Dec 2026, 4:51 PM PKT, approved by Nazzal)
 - npm.io (https://npm.io/package/letras-diferentes) deleted from the client sheet: the page has returned 404 "Package Not Found" since 10 Dec. Rows below it moved up one, so PyPI Stats is now row 15 and the auto-indexed rows are 16-40.
+
+## Re-check (11 Dec 2026, 11:14 AM PKT)
+- Row 14 Libraries.io: still Pending Review. Still 403 to automated checks, so it could not be verified.
+- Row 4 Firefox (AMO) is now Live (see fontes-para-instagram STATUS).
+- Row 8 npm: npmjs.com shows a bot check, but the npm registry confirms letras-diferentes is published.
+- npm.io (removed from the sheet on 10 Dec) still returns 404.
+Client sheet totals: 38 platform rows = 37 Live, 1 Pending Review (Libraries.io row 14).
