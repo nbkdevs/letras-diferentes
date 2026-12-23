@@ -89,3 +89,4 @@ MIT © Fonte de Letra
 - Pacote Dart: https://pub.dev/packages/letras_diferentes
 - Espelho no GitLab: https://gitlab.com/nbkdevs/letras-diferentes
 - Estatísticas de downloads no npm: https://npmtrends.com/letras-diferentes
+- Página do pacote no npm.io: https://npm.io/package/letras-diferentes
