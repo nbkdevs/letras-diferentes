@@ -1,0 +1,17 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Letras Diferentes",
+  "description": "Biblioteca e CLI em Node.js para converter texto comum em letras diferentes em Unicode, molduras decorativas e normalizacao em portugues.",
+  "folders": [
+    "lib"
+  ],
+  "excludeFolders": [
+    "node_modules",
+    "store-graphics",
+    "theme"
+  ],
+  "rules": [
+    "Preserve accented Portuguese characters using NFD decomposition before mapping.",
+    "Use normalize() to convert Unicode stylized text back to plain ASCII."
+  ]
+}

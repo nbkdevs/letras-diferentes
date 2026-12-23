@@ -1,0 +1,29 @@
+# Letras Diferentes (letras-diferentes)
+
+> Biblioteca e CLI em Node.js para converter texto comum em [Letras Diferentes](https://fontedeletra.com/letras-diferentes/) usando 20 estilos Unicode, 10 molduras decorativas, normalizacao reversa e contagem de caracteres (code points e UTF-16).
+
+## Visao Geral
+- Site oficial: [Letras Diferentes](https://fontedeletra.com/letras-diferentes/)
+- Repositorio: https://github.com/nbkdevs/letras-diferentes
+- Pacote npm: https://www.npmjs.com/package/letras-diferentes
+- Licenca: MIT
+- Zero dependencias externas, suporte completo a acentos em portugues (ç, ã, é, ô).
+
+## API Principal
+- stylize(text, styleId) / estilizar(text, styleId): converte texto para um dos 20 estilos Unicode (negrito, cursiva, gotica, monoespacada, circulada, pequenas, etc.).
+- allStyles(text, category?) / todosEstilos(text, category?): retorna o texto convertido em todos os estilos (ou filtrado por categoria).
+- normalize(text, opts?) / normalizar(text, opts?): converte texto estilizado em Unicode de volta para texto simples.
+- frame(text, frameId) / moldura(text, frameId): aplica uma das 10 molduras decorativas (ex.: asas, estrelas).
+- countChars(text) / contarCaracteres(text): retorna { codePoints, utf16 }.
+- listStyles() / listFrames(): lista todos os estilos e molduras disponiveis.
+
+## Exemplo Rapido
+```js
+const { stylize, normalize, frame } = require('letras-diferentes');
+const styled = stylize('Fonte de Letra', 'cursiva');
+const framed = frame(styled, 'asas');
+const plain = normalize(styled);
+```
+
+## Recurso Online
+Experimente todos os estilos com copia em um clique em [Letras Diferentes](https://fontedeletra.com/letras-diferentes/).
